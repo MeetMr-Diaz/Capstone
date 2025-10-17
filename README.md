@@ -47,7 +47,7 @@ cd  test
 
 to run test: node {test name}. For example: node loginTest
 
-Test Student Login Credentials username: umkc@umkc.edu password: umkc
+Test Student Login Credentials username: umkc@umkc.edu password: xxxx
 
 
 
